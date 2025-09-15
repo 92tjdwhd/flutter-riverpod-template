@@ -1,4 +1,4 @@
-# Mobi Party Link
+# flutter-riverpod-template
 
 Flutter Riverpod + Clean Architecture를 사용한 실제 회사 표준 모바일 애플리케이션입니다.
 
