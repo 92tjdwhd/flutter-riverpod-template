@@ -20,7 +20,7 @@ rm -rf .git
 git init
 
 # 패키지명 변경 (필요시)
-# find . -name "*.dart" -exec sed -i '' "s/com.ideaware.mobipartylink/your.package.name/g" {} \;
+# find . -name "*.dart" -exec sed -i '' "s/studio.deskmoment/your.package.name/g" {} \;
 
 # 초기 커밋
 git add .
