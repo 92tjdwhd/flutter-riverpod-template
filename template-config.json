@@ -1,0 +1,10 @@
+{
+  "project_name": "{{PROJECT_NAME}}",
+  "package_name": "{{PACKAGE_NAME}}",
+  "bundle_id": "{{BUNDLE_ID}}",
+  "description": "{{DESCRIPTION}}",
+  "version": "1.0.0",
+  "flutter_version": "3.0+",
+  "android_target": "35",
+  "ios_target": "15.0"
+}
